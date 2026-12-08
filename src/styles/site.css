@@ -46,7 +46,7 @@ section[id] { scroll-margin-top: var(--s6); }
 .nav-cta:hover { background: var(--wash); }
 .nav-cta svg { width: 15px; height: 15px; }
 [data-icon] { display: inline-flex; align-items: center; }
-.hero { display: grid; grid-template-columns: .84fr 1.16fr; gap: clamp(var(--s8), 6.1vw, var(--s24)); align-items: center; padding-block: var(--s8) var(--s10); }
+.hero { display: grid; grid-template-columns: .84fr 1.16fr; gap: clamp(var(--s8), 6.1vw, var(--s24)); align-items: center; padding-block: var(--s6) var(--s8); }
 .hero-copy { padding-block: var(--s4); min-width: 0; }
 .eyebrow { font-size: var(--label); font-weight: 750; letter-spacing: .16em; line-height: 1.4; color: var(--moss); }
 .hero-date { display: inline-block; padding: var(--s2) var(--s3); border: 1px solid var(--line); border-radius: 100px; }
@@ -62,8 +62,8 @@ h1 em { color: var(--moss); font-weight: 450; font-size: .93em; }
 .hero-button { margin-top: var(--s6); min-height: 49px; }
 .hero-button [data-icon]:last-child { margin-left: var(--s2); }
 .hero-note { margin-top: var(--s3); font-size: var(--small); color: var(--muted); }
-.hero-photo { position: relative; background: var(--wash); overflow: hidden; border-radius: 160px 14px 14px 14px; min-width: 0; isolation: isolate; }
-.hero-photo img { aspect-ratio: 1.32; object-fit: cover; object-position: 62% 55%; }
+.hero-photo { position: relative; background: var(--wash); overflow: hidden; border-radius: 160px 14px 14px 14px; min-width: 0; isolation: isolate; height: auto; }
+.hero-photo img { aspect-ratio: 1.32; object-fit: cover; object-position: 62% 55%; height: auto; max-height: 600px; }
 .hero-photo::after { content: ''; position: absolute; inset: 60% 0 0; background: linear-gradient(transparent, rgba(29,26,16,.58)); pointer-events: none; }
 .hero-photo figcaption { position: absolute; z-index: 1; bottom: var(--s5); right: var(--s6); color: var(--white); display: flex; align-items: center; gap: var(--s2); font-size: var(--label); font-weight: 700; letter-spacing: .15em; }
 .hero-photo figcaption span, .section-index span { display: inline-block; width: 26px; height: 1px; background: currentColor; }

@@ -50,7 +50,7 @@ export const site: SiteConfig = {
   greeting:
     'Estamos montando nossa casa e preparando a lua de mel. Se quiser nos presentear, reunimos aqui algumas ideias para esse começo.',
 
-  cover: 'images/capa/casal.webp',
+  cover: 'images/capa/vini-lis.png',
 
   coverAlt:
     'Casal ilustrativo caminhando entre dunas ao pôr do sol',
