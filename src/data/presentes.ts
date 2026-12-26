@@ -11,6 +11,7 @@ export type Gift = {
   storeUrl?: string;
 };
 
+//Categorias de presentes
 export const categories = [
   {
     "id": "cozinha",
@@ -19,7 +20,7 @@ export const categories = [
   },
   {
     "id": "casa",
-    "label": "Cama, mesa e banho",
+    "label": "Casa",
     "icon": "bed"
   },
   {
@@ -39,18 +40,19 @@ export const categories = [
   }
 ];
 
+//Lista de presentes
 export const gifts: Gift[] = [
   {
     "id": "cafeteira",
     "category": "cozinha",
     "name": "Cafeteira Espresso",
-    "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 48990,
-    "image": "cafe.webp",
+    "description": "Para preparar aquele café especial.",
+    "priceCents": 60930,
+    "image": "cafeteira_expresso.webp",
     "imageAlt": "Ilustração de cafeteira espresso",
     "pix": true,
     "featured": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Cafeteira%20Espresso"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Cafeteira%20Espresso"
   },
   {
     "id": "lencois",
@@ -61,7 +63,7 @@ export const gifts: Gift[] = [
     "image": "cama.webp",
     "imageAlt": "Ilustração de jogo de cama",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Cama"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Cama"
   },
   {
     "id": "tacas",
@@ -72,29 +74,29 @@ export const gifts: Gift[] = [
     "image": "tacas.webp",
     "imageAlt": "Ilustração de conjunto de taças",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Conjunto%20de%20Ta%C3%A7as"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Conjunto%20de%20Ta%C3%A7as"
   },
   {
     "id": "panelas",
     "category": "cozinha",
-    "name": "Jogo de Panelas",
+    "name": "Jogo de Panelas Inox",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 38900,
+    "priceCents": 43931,
     "image": "panelas.webp",
     "imageAlt": "Ilustração de jogo de panelas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Panelas"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Panelas"
   },
   {
     "id": "airfryer",
     "category": "cozinha",
     "name": "Air Fryer",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 42990,
+    "priceCents": 34990,
     "image": "airfryer.webp",
     "imageAlt": "Ilustração de air fryer",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Air%20Fryer"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Air%20Fryer"
   },
   {
     "id": "jantar",
@@ -135,114 +137,92 @@ export const gifts: Gift[] = [
     "image": "tacas-cristal.webp",
     "imageAlt": "Ilustração de taças de cristal",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Ta%C3%A7as%20de%20Cristal"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Ta%C3%A7as%20de%20Cristal"
   },
   {
     "id": "liquidificador",
     "category": "cozinha",
     "name": "Liquidificador",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 19990,
+    "priceCents": 13990,
     "image": "liquidificador.webp",
     "imageAlt": "Ilustração de liquidificador",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Liquidificador"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Liquidificador"
   },
   {
     "id": "batedeira",
     "category": "cozinha",
     "name": "Batedeira",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 25990,
+    "priceCents": 23990,
     "image": "batedeira.webp",
     "imageAlt": "Ilustração de batedeira",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Batedeira"
-  },
-  {
-    "id": "sanduicheira",
-    "category": "cozinha",
-    "name": "Sanduicheira",
-    "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 12990,
-    "image": "sanduicheira.webp",
-    "imageAlt": "Ilustração de sanduicheira",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Sanduicheira"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Batedeira"
   },
   {
     "id": "chaleira",
     "category": "cozinha",
     "name": "Chaleira Elétrica",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 15990,
+    "priceCents": 5990,
     "image": "chaleira.webp",
     "imageAlt": "Ilustração de chaleira elétrica",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Chaleira%20El%C3%A9trica"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Chaleira%20El%C3%A9trica"
   },
   {
-    "id": "torradeira",
+    "id": "temperos",
     "category": "cozinha",
-    "name": "Torradeira",
+    "name": "Porta Temperos",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 18990,
-    "image": "torradeira.webp",
-    "imageAlt": "Ilustração de torradeira",
+    "priceCents": 3790,
+    "image": "temperos.webp",
+    "imageAlt": "Ilustração de porta temperos",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Torradeira"
-  },
-  {
-    "id": "processador",
-    "category": "cozinha",
-    "name": "Processador de Alimentos",
-    "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 28990,
-    "image": "processador.webp",
-    "imageAlt": "Ilustração de processador de alimentos",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Processador%20de%20Alimentos"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Processador%20de%20Alimentos"
   },
   {
     "id": "frigideira",
     "category": "cozinha",
-    "name": "Frigideira Antiaderente",
+    "name": "Kit Frigideiras Antiaderente",
     "description": "Para preparar novas receitas e boas memórias.",
     "priceCents": 11990,
     "image": "frigideira.webp",
     "imageAlt": "Ilustração de frigideira antiaderente",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Frigideira%20Antiaderente"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Frigideira%20Antiaderente"
   },
   {
     "id": "pressao",
     "category": "cozinha",
-    "name": "Panela de Pressão",
+    "name": "Panela de Pressão Elétrica",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 19990,
+    "priceCents": 36990,
     "image": "pressao.webp",
     "imageAlt": "Ilustração de panela de pressão",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Panela%20de%20Press%C3%A3o"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Panela%20de%20Press%C3%A3o"
   },
   {
     "id": "facas",
     "category": "cozinha",
     "name": "Jogo de Facas",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 14990,
+    "priceCents": 14690,
     "image": "facas.webp",
     "imageAlt": "Ilustração de jogo de facas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Facas"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Facas"
   },
   {
     "id": "tabua",
     "category": "cozinha",
-    "name": "Tábua de Corte",
+    "name": "Tábua de Corte Inox",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 7990,
-    "image": "tabua.webp",
+    "priceCents": 3690,
+    "image": "tabua.jpg",
     "imageAlt": "Ilustração de tábua de corte",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=T%C3%A1bua%20de%20Corte"
@@ -252,7 +232,7 @@ export const gifts: Gift[] = [
     "category": "cozinha",
     "name": "Jogo de Assadeiras",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 13990,
+    "priceCents": 6990,
     "image": "assadeiras.webp",
     "imageAlt": "Ilustração de jogo de assadeiras",
     "pix": true,
@@ -263,55 +243,55 @@ export const gifts: Gift[] = [
     "category": "cozinha",
     "name": "Potes Herméticos",
     "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 9990,
+    "priceCents": 8590,
     "image": "potes.webp",
     "imageAlt": "Ilustração de potes herméticos",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Potes%20Herm%C3%A9ticos"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Potes%20Herm%C3%A9ticos"
   },
   {
-    "id": "escorredor",
+    "id": "petisqueira",
     "category": "cozinha",
-    "name": "Escorredor de Louça",
-    "description": "Para preparar novas receitas e boas memórias.",
-    "priceCents": 11990,
-    "image": "escorredor.webp",
-    "imageAlt": "Ilustração de escorredor de louça",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Escorredor%20de%20Lou%C3%A7a"
-  },
-  {
-    "id": "utensilios",
-    "category": "cozinha",
-    "name": "Kit de Utensílios",
+    "name": "Petisqueira",
     "description": "Para preparar novas receitas e boas memórias.",
     "priceCents": 8990,
-    "image": "utensilios.webp",
-    "imageAlt": "Ilustração de kit de utensílios",
+    "image": "petisqueira.jpg",
+    "imageAlt": "Ilustração de petisqueira",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Kit%20de%20Utens%C3%ADlios"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Escorredor%20de%20Lou%C3%A7a"
+  },
+  {
+    "id": "boleira",
+    "category": "casa",
+    "name": "Boleira de Bambu",
+    "description": "Para preparar novas receitas e boas memórias.",
+    "priceCents": 5000,
+    "image": "boleira.jpg",
+    "imageAlt": "Ilustração de boleira de bambu",
+    "pix": true,
+    // "storeUrl": "https://www.amazon.com.br/s?k=Boleira%20de%20Bambu"
   },
   {
     "id": "toalhas",
     "category": "casa",
-    "name": "Jogo de Toalhas",
+    "name": "Jogo de Toalhas 100% Algodão",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 19990,
-    "image": "toalhas.webp",
+    "priceCents": 15990,
+    "image": "toalhas.jpg",
     "imageAlt": "Ilustração de jogo de toalhas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Toalhas"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Toalhas"
   },
   {
     "id": "edredom",
     "category": "casa",
     "name": "Edredom Casal",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 24990,
+    "priceCents": 19990,
     "image": "edredom.webp",
     "imageAlt": "Ilustração de edredom casal",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Edredom%20Casal"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Edredom%20Casal"
   },
   {
     "id": "travesseiros",
@@ -333,7 +313,7 @@ export const gifts: Gift[] = [
     "image": "cobre-leito.webp",
     "imageAlt": "Ilustração de cobre-leito",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Cobre-leito"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Cobre-leito"
   },
   {
     "id": "manta",
@@ -344,18 +324,18 @@ export const gifts: Gift[] = [
     "image": "manta.webp",
     "imageAlt": "Ilustração de manta para sofá",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Manta%20para%20Sof%C3%A1"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Manta%20para%20Sof%C3%A1"
   },
   {
-    "id": "roupoes",
-    "category": "casa",
-    "name": "Par de Roupões",
+    "id": "faqueiro",
+    "category": "cozinha",
+    "name": "Faqueiro de Aço Inox",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 24990,
-    "image": "roupoes.webp",
-    "imageAlt": "Ilustração de par de roupões",
+    "priceCents": 10540,
+    "image": "faqueiro.jpg",
+    "imageAlt": "Ilustração de faqueiro de aço inox",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Par%20de%20Roup%C3%B5es"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Par%20de%20Roup%C3%B5es"
   },
   {
     "id": "tapete-banho",
@@ -373,33 +353,33 @@ export const gifts: Gift[] = [
     "category": "casa",
     "name": "Aparelho de Jantar",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 34990,
+    "priceCents": 29990,
     "image": "jantar-louca.webp",
     "imageAlt": "Ilustração de aparelho de jantar",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Aparelho%20de%20Jantar"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Aparelho%20de%20Jantar"
   },
   {
-    "id": "faqueiro",
-    "category": "casa",
-    "name": "Faqueiro",
+    "id": "vasilhas",
+    "category": "cozinha",
+    "name": "Vasilhas Bowls Inox",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 18990,
-    "image": "faqueiro.webp",
-    "imageAlt": "Ilustração de faqueiro",
+    "priceCents": 8990,
+    "image": "vasilhas.webp",
+    "imageAlt": "Ilustração de vasilhas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Faqueiro"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Faqueiro"
   },
   {
     "id": "copos",
     "category": "casa",
     "name": "Jogo de Copos",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 7990,
+    "priceCents": 4930,
     "image": "copos.webp",
     "imageAlt": "Ilustração de jogo de copos",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Copos"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20Copos"
   },
   {
     "id": "xicaras",
@@ -410,18 +390,18 @@ export const gifts: Gift[] = [
     "image": "xicaras.webp",
     "imageAlt": "Ilustração de jogo de xícaras",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20X%C3%ADcaras"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20de%20X%C3%ADcaras"
   },
   {
     "id": "toalha-mesa",
     "category": "casa",
     "name": "Toalha de Mesa",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 9990,
-    "image": "toalha-mesa.webp",
+    "priceCents": 7990,
+    "image": "toalha-mesa.jpg",
     "imageAlt": "Ilustração de toalha de mesa",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Toalha%20de%20Mesa"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Toalha%20de%20Mesa"
   },
   {
     "id": "jogo-americano",
@@ -444,6 +424,17 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de guardanapos de tecido",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Guardanapos%20de%20Tecido"
+  },
+  {
+    "id": "utensilios",
+    "category": "cozinha",
+    "name": "Utensílios de Cozinha",
+    "description": "Um carinho para deixar nosso lar mais acolhedor.",
+    "priceCents": 4790,
+    "image": "utensilios.webp",
+    "imageAlt": "Ilustração de utensílios de cozinha",
+    "pix": true,
+    // "storeUrl": "https://www.amazon.com.br/s?k=Utens%C3%ADlios%20de%20Cozinha"
   },
   {
     "id": "geladeira",
@@ -469,14 +460,14 @@ export const gifts: Gift[] = [
   },
   {
     "id": "microondas",
-    "category": "eletrodomesticos",
+    "category": "cozinha",
     "name": "Micro-ondas",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 64990,
+    "priceCents": 40000,
     "image": "microondas.webp",
     "imageAlt": "Ilustração de micro-ondas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Micro-ondas"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Micro-ondas"
   },
   {
     "id": "lavadora",
@@ -490,59 +481,59 @@ export const gifts: Gift[] = [
     "storeUrl": "https://www.amazon.com.br/s?k=M%C3%A1quina%20de%20Lavar"
   },
   {
-    "id": "lava-loucas",
-    "category": "eletrodomesticos",
-    "name": "Lava-louças",
+    "id": "mesaposta",
+    "category": "casa",
+    "name": "Kit Mesa Posta Bambu",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 229900,
-    "image": "lava-loucas.webp",
-    "imageAlt": "Ilustração de lava-louças",
+    "priceCents": 28949,
+    "image": "mesaposta.webp",
+    "imageAlt": "Ilustração de kit mesa posta bambu",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Lava-lou%C3%A7as"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Lava-lou%C3%A7as"
   },
   {
-    "id": "aspirador",
-    "category": "eletrodomesticos",
-    "name": "Aspirador de Pó",
+    "id": "passadeira",
+    "category": "casa",
+    "name": "Passadeira de Roupas à Vapor",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 29990,
-    "image": "aspirador.webp",
-    "imageAlt": "Ilustração de aspirador de pó",
+    "priceCents": 16532,
+    "image": "passadeira.webp",
+    "imageAlt": "Ilustração de passadeira de roupas à vapor",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Aspirador%20de%20P%C3%B3"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Aspirador%20de%20P%C3%B3"
   },
   {
     "id": "robo-aspirador",
-    "category": "eletrodomesticos",
+    "category": "casa",
     "name": "Robô Aspirador",
     "description": "Mais praticidade para o nosso dia a dia.",
     "priceCents": 79990,
     "image": "robo-aspirador.webp",
     "imageAlt": "Ilustração de robô aspirador",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Rob%C3%B4%20Aspirador"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Rob%C3%B4%20Aspirador"
   },
   {
     "id": "ferro",
-    "category": "eletrodomesticos",
+    "category": "casa",
     "name": "Ferro de Passar",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 13990,
+    "priceCents": 9990,
     "image": "ferro.webp",
     "imageAlt": "Ilustração de ferro de passar",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Ferro%20de%20Passar"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Ferro%20de%20Passar"
   },
   {
     "id": "ventilador",
-    "category": "eletrodomesticos",
+    "category": "casa",
     "name": "Ventilador",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 19990,
+    "priceCents": 13990,
     "image": "ventilador.webp",
     "imageAlt": "Ilustração de ventilador",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Ventilador"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Ventilador"
   },
   {
     "id": "ar-condicionado",
@@ -565,17 +556,6 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de smart tv",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Smart%20TV"
-  },
-  {
-    "id": "purificador",
-    "category": "eletrodomesticos",
-    "name": "Purificador de Água",
-    "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 59990,
-    "image": "purificador.webp",
-    "imageAlt": "Ilustração de purificador de água",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Purificador%20de%20%C3%81gua"
   },
   {
     "id": "luminaria",
@@ -619,7 +599,7 @@ export const gifts: Gift[] = [
     "image": "almofadas.webp",
     "imageAlt": "Ilustração de kit de almofadas",
     "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Kit%20de%20Almofadas"
+    // "storeUrl": "https://www.amazon.com.br/s?k=Kit%20de%20Almofadas"
   },
   {
     "id": "tapete",
@@ -693,7 +673,7 @@ export const gifts: Gift[] = [
     "name": "Porta-retratos",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 6990,
-    "image": "porta-retratos.webp",
+    "image": "porta_retratos.jpg",
     "imageAlt": "Ilustração de porta-retratos",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Porta-retratos"
@@ -704,7 +684,7 @@ export const gifts: Gift[] = [
     "name": "Abajur",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 17990,
-    "image": "abajur.webp",
+    "image": "abajur.jpeg",
     "imageAlt": "Ilustração de abajur",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Abajur"
@@ -808,5 +788,27 @@ export const gifts: Gift[] = [
     "image": "massagem.webp",
     "imageAlt": "Ilustração de massagem relaxante",
     "pix": true
+  },
+  {
+    "id": "spa",
+    "category": "experiencias",
+    "name": "Dia de Spa",
+    "description": "Uma contribuição para um dia especial a dois.",
+    "priceCents": 100000,
+    "image": "spa.webp",
+    "imageAlt": "Ilustração de dia de spa",
+    "pix": true
+  },
+  {
+  "id": "soundbar",
+  "category": "eletrodomesticos",
+  "name": "Soundbar",
+  "description": "Para transformar noites de filme em sessão de cinema em casa.",
+  "priceCents": 99900,
+  "image": "soundbar.jpg",
+  "imageAlt": "Ilustração de soundbar sob uma TV",
+  "pix": true,
+  "featured": false,
+  // "storeUrl": "https://www.amazon.com.br/s?k=Soundbar"
   }
 ];

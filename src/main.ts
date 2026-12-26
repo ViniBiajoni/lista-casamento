@@ -961,10 +961,10 @@ const deliveryInstruction = !deliveryVisible
     ? 'Os endereços mostrados nesta versão são ilustrativos. Não os utilize para entregas reais.'
     : deliveryAddresses.length === 1
       ? 'Use o endereço informado na seção de entrega.'
-      : 'Escolha um dos endereços informados na seção de entrega. Não é necessário enviar para todos.';
+      : 'Escolha um dos endereços informados na seção de entrega. Não é necessário enviar para ambos.';
 
 el('store-guide').textContent =
-  `Nos itens com link, confira o preço, o frete e o prazo na loja. ${deliveryInstruction}`;
+  `Caso prefira enviar um presente, confira o preço, o frete e o prazo na loja desejada. ${deliveryInstruction}`;
 
 const addressesContainer =
   el('delivery-addresses');

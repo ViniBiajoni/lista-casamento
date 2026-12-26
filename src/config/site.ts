@@ -41,6 +41,7 @@ export type SiteConfig = {
 
 const chavePix = 'bb299fbb-676e-408f-bfb8-04271cad6f5c';
 
+//Configuração do site, altere apenas os valores das propriedades, não altere a estrutura do objeto.
 export const site: SiteConfig = {
   firstName: 'Lis',
   secondName: 'Vinícius',
@@ -50,7 +51,7 @@ export const site: SiteConfig = {
   greeting:
     'Estamos montando nossa casa e preparando a lua de mel. Se quiser nos presentear, reunimos aqui algumas ideias para esse começo.',
 
-  cover: 'images/capa/vini-lis.png',
+  cover: 'images/capa/vini-lis.jpeg',
 
   coverAlt:
     'Casal ilustrativo caminhando entre dunas ao pôr do sol',
@@ -66,7 +67,7 @@ export const site: SiteConfig = {
     mode: 'public',
 
     note:
-      'Se optar pela compra em loja, utilize um dos endereços abaixo no checkout. Não é necessário enviar para todos.',
+      'Se optar pela compra em loja, utilize um dos endereços abaixo no checkout. Não é necessário enviar para ambos.',
 
     addresses: [
       {
