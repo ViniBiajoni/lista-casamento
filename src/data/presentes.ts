@@ -712,5 +712,15 @@ export const gifts: Gift[] = [
   "pix": true,
   "featured": false,
   // "storeUrl": "https://www.amazon.com.br/s?k=Soundbar"
+  },
+  {
+    "id": "torradeira",
+    "category": "cozinha",
+    "name": "Torradeira",
+    "description": "Para preparar novas receitas e boas memórias.",
+    "priceCents": 9000,
+    "image": "torradeira.png",
+    "imageAlt": "Ilustração de torradeira",
+    "pix": true,
   }
 ];
