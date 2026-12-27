@@ -470,23 +470,12 @@ export const gifts: Gift[] = [
     // "storeUrl": "https://www.amazon.com.br/s?k=Ventilador"
   },
   {
-    "id": "ar-condicionado",
-    "category": "eletrodomesticos",
-    "name": "Ar-condicionado",
-    "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 199900,
-    "image": "ar-condicionado.webp",
-    "imageAlt": "Ilustração de ar-condicionado",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Ar-condicionado"
-  },
-  {
     "id": "smart-tv",
     "category": "eletrodomesticos",
     "name": "Smart TV",
     "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 179900,
-    "image": "smart-tv.webp",
+    "priceCents": 200000,
+    "image": "smart-tv.png",
     "imageAlt": "Ilustração de smart tv",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Smart%20TV"
@@ -629,7 +618,7 @@ export const gifts: Gift[] = [
     "name": "Diária na Lua de Mel",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 45000,
-    "image": "hospedagem.webp",
+    "image": "hospedagem.png",
     "imageAlt": "Ilustração de diária na lua de mel",
     "pix": true
   },
@@ -659,7 +648,7 @@ export const gifts: Gift[] = [
     "name": "Transfer da Viagem",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 20000,
-    "image": "transfer.webp",
+    "image": "transfer.png",
     "imageAlt": "Ilustração de transfer da viagem",
     "pix": true
   },
