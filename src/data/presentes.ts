@@ -632,7 +632,7 @@ export const gifts: Gift[] = [
     {
     "id": "taca-sobremesa",
     "category": "casa",
-    "name": "Taças de Sobremesa ",
+    "name": "Taças de Sobremesa",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
     "priceCents": 14990,
     "image": "taca-sobremesa.jpeg",
@@ -729,6 +729,16 @@ export const gifts: Gift[] = [
     "priceCents": 15000,
     "image": "garrafa-termica.jpeg",
     "imageAlt": "Ilustração de garrafa térmica",
+    "pix": true
+  },
+  {
+    "name": "Organizadores guarda-roupa",
+    "id": "organizadores-guarda-roupa",
+    "category": "casa",
+    "description": "Para manter o guarda-roupa organizado e otimizar o espaço.",
+    "priceCents": 13000,
+    "image": "organizadores-guarda_roupas.png",
+    "imageAlt": "Ilustração de organizadores de guarda-roupa",
     "pix": true
   }
 ];
