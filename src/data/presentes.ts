@@ -497,7 +497,7 @@ export const gifts: Gift[] = [
     "name": "Vaso Decorativo",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 9990,
-    "image": "vaso.webp",
+    "image": "vaso.jpeg",
     "imageAlt": "Ilustração de vaso decorativo",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Vaso%20Decorativo"
@@ -556,17 +556,6 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de relógio de parede",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Rel%C3%B3gio%20de%20Parede"
-  },
-  {
-    "id": "velas",
-    "category": "decoracao",
-    "name": "Kit de Velas",
-    "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 7990,
-    "image": "velas.webp",
-    "imageAlt": "Ilustração de kit de velas",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Kit%20de%20Velas"
   },
   {
     "id": "planta",
