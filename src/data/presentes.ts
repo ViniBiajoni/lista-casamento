@@ -505,10 +505,10 @@ export const gifts: Gift[] = [
   {
     "id": "quadros",
     "category": "decoracao",
-    "name": "Conjunto de Quadros",
+    "name": "Quadro",
     "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 15990,
-    "image": "quadros.webp",
+    "priceCents": 16990,
+    "image": "quadros.jpeg",
     "imageAlt": "Ilustração de conjunto de quadros",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Conjunto%20de%20Quadros"
