@@ -666,7 +666,7 @@ export const gifts: Gift[] = [
     "name": "Passeio de Aventura",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 28000,
-    "image": "aventura.webp",
+    "image": "aventura.png",
     "imageAlt": "Ilustração de passeio de aventura",
     "pix": true
   },
