@@ -530,7 +530,7 @@ export const gifts: Gift[] = [
     "name": "Tapete para Sala",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 29990,
-    "image": "tapete.webp",
+    "image": "tapete.jpeg",
     "imageAlt": "Ilustração de tapete para sala",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Tapete%20para%20Sala"
@@ -556,17 +556,6 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de relógio de parede",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Rel%C3%B3gio%20de%20Parede"
-  },
-  {
-    "id": "planta",
-    "category": "decoracao",
-    "name": "Planta para a Casa",
-    "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 11990,
-    "image": "planta.webp",
-    "imageAlt": "Ilustração de planta para a casa",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Planta%20para%20a%20Casa"
   },
   {
     "id": "porta-retratos",
@@ -606,7 +595,7 @@ export const gifts: Gift[] = [
     "name": "Piquenique a Dois",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 15000,
-    "image": "piquenique.webp",
+    "image": "piquenique.png",
     "imageAlt": "Ilustração de piquenique a dois",
     "pix": true
   },
@@ -686,7 +675,7 @@ export const gifts: Gift[] = [
     "name": "Massagem Relaxante",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 24000,
-    "image": "massagem.webp",
+    "image": "massagem.png",
     "imageAlt": "Ilustração de massagem relaxante",
     "pix": true
   },
@@ -696,7 +685,7 @@ export const gifts: Gift[] = [
     "name": "Dia de Spa",
     "description": "Uma contribuição para um dia especial a dois.",
     "priceCents": 100000,
-    "image": "spa.webp",
+    "image": "spa.png",
     "imageAlt": "Ilustração de dia de spa",
     "pix": true
   },
@@ -721,5 +710,25 @@ export const gifts: Gift[] = [
     "image": "torradeira.png",
     "imageAlt": "Ilustração de torradeira",
     "pix": true,
+  },
+  {
+    "id": "espremedor" ,
+    "category": "cozinha",
+    "name": "Espremedor",
+    "description": "Para preparar sucos frescos e saudáveis.",
+    "priceCents": 12000,
+    "image": "espremedor.png",
+    "imageAlt": "Ilustração de espremedor",
+    "pix": true
+  },
+  {
+    "id": "garrafa-termica",
+    "category": "cozinha",
+    "name": "Garrafa Térmica",
+    "description": "Para manter suas bebidas quentes ou frias por mais tempo.",
+    "priceCents": 15000,
+    "image": "garrafa-termica.jpeg",
+    "imageAlt": "Ilustração de garrafa térmica",
+    "pix": true
   }
 ];
