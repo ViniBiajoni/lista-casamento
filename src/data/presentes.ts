@@ -536,23 +536,12 @@ export const gifts: Gift[] = [
     "storeUrl": "https://www.amazon.com.br/s?k=Tapete%20para%20Sala"
   },
   {
-    "id": "cortina",
-    "category": "decoracao",
-    "name": "Cortina",
-    "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 19990,
-    "image": "cortina.webp",
-    "imageAlt": "Ilustração de cortina",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Cortina"
-  },
-  {
     "id": "espelho",
     "category": "decoracao",
     "name": "Espelho Decorativo",
     "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 24990,
-    "image": "espelho.webp",
+    "priceCents": 34990,
+    "image": "espelho.png",
     "imageAlt": "Ilustração de espelho decorativo",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Espelho%20Decorativo"
