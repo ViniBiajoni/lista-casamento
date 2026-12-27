@@ -294,17 +294,6 @@ export const gifts: Gift[] = [
     // "storeUrl": "https://www.amazon.com.br/s?k=Edredom%20Casal"
   },
   {
-    "id": "travesseiros",
-    "category": "casa",
-    "name": "Par de Travesseiros",
-    "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 13990,
-    "image": "travesseiros.webp",
-    "imageAlt": "Ilustração de par de travesseiros",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Par%20de%20Travesseiros"
-  },
-  {
     "id": "cobre-leito",
     "category": "casa",
     "name": "Cobre-leito",
@@ -336,17 +325,6 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de faqueiro de aço inox",
     "pix": true,
     // "storeUrl": "https://www.amazon.com.br/s?k=Par%20de%20Roup%C3%B5es"
-  },
-  {
-    "id": "tapete-banho",
-    "category": "casa",
-    "name": "Tapete de Banheiro",
-    "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 5990,
-    "image": "tapete-banho.webp",
-    "imageAlt": "Ilustração de tapete de banheiro",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Tapete%20de%20Banheiro"
   },
   {
     "id": "jantar-louca",
@@ -406,24 +384,13 @@ export const gifts: Gift[] = [
   {
     "id": "jogo-americano",
     "category": "casa",
-    "name": "Jogo Americano",
+    "name": "Jogo Americano 6pçs",
     "description": "Um carinho para deixar nosso lar mais acolhedor.",
     "priceCents": 8990,
-    "image": "jogo-americano.webp",
+    "image": "jogo-americano.jpeg",
     "imageAlt": "Ilustração de jogo americano",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Jogo%20Americano"
-  },
-  {
-    "id": "guardanapos",
-    "category": "casa",
-    "name": "Guardanapos de Tecido",
-    "description": "Um carinho para deixar nosso lar mais acolhedor.",
-    "priceCents": 6990,
-    "image": "guardanapos.webp",
-    "imageAlt": "Ilustração de guardanapos de tecido",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Guardanapos%20de%20Tecido"
   },
   {
     "id": "utensilios",
@@ -437,28 +404,6 @@ export const gifts: Gift[] = [
     // "storeUrl": "https://www.amazon.com.br/s?k=Utens%C3%ADlios%20de%20Cozinha"
   },
   {
-    "id": "geladeira",
-    "category": "eletrodomesticos",
-    "name": "Geladeira",
-    "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 289900,
-    "image": "geladeira.webp",
-    "imageAlt": "Ilustração de geladeira",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Geladeira"
-  },
-  {
-    "id": "fogao",
-    "category": "eletrodomesticos",
-    "name": "Fogão",
-    "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 129900,
-    "image": "fogao.webp",
-    "imageAlt": "Ilustração de fogão",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=Fog%C3%A3o"
-  },
-  {
     "id": "microondas",
     "category": "cozinha",
     "name": "Micro-ondas",
@@ -468,17 +413,6 @@ export const gifts: Gift[] = [
     "imageAlt": "Ilustração de micro-ondas",
     "pix": true,
     // "storeUrl": "https://www.amazon.com.br/s?k=Micro-ondas"
-  },
-  {
-    "id": "lavadora",
-    "category": "eletrodomesticos",
-    "name": "Máquina de Lavar",
-    "description": "Mais praticidade para o nosso dia a dia.",
-    "priceCents": 189900,
-    "image": "lavadora.webp",
-    "imageAlt": "Ilustração de máquina de lavar",
-    "pix": true,
-    "storeUrl": "https://www.amazon.com.br/s?k=M%C3%A1quina%20de%20Lavar"
   },
   {
     "id": "mesaposta",
