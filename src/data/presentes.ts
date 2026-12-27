@@ -551,8 +551,8 @@ export const gifts: Gift[] = [
     "category": "decoracao",
     "name": "Relógio de Parede",
     "description": "Um detalhe especial para a nossa casa.",
-    "priceCents": 8990,
-    "image": "relogio.webp",
+    "priceCents": 8900,
+    "image": "relogio.jpeg",
     "imageAlt": "Ilustração de relógio de parede",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Rel%C3%B3gio%20de%20Parede"
@@ -657,7 +657,7 @@ export const gifts: Gift[] = [
     "name": "Brinde na Lua de Mel",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 12000,
-    "image": "brinde.webp",
+    "image": "brinde.png",
     "imageAlt": "Ilustração de brinde na lua de mel",
     "pix": true
   },
