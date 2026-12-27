@@ -486,7 +486,7 @@ export const gifts: Gift[] = [
     "name": "Luminária de Mesa",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 14990,
-    "image": "luminaria.webp",
+    "image": "luminaria.jpeg",
     "imageAlt": "Ilustração de luminária de mesa",
     "pix": true,
     "storeUrl": "https://www.amazon.com.br/s?k=Lumin%C3%A1ria%20de%20Mesa"
@@ -635,9 +635,19 @@ export const gifts: Gift[] = [
     "category": "experiencias",
     "name": "Sobremesa a Dois",
     "description": "Uma contribuição para momentos especiais a dois.",
-    "priceCents": 6500,
-    "image": "sobremesa.webp",
+    "priceCents": 7000,
+    "image": "sobremesa.png",
     "imageAlt": "Ilustração de sobremesa a dois",
+    "pix": true
+  },
+    {
+    "id": "taca-sobremesa",
+    "category": "casa",
+    "name": "Taças de Sobremesa ",
+    "description": "Um carinho para deixar nosso lar mais acolhedor.",
+    "priceCents": 14990,
+    "image": "taca-sobremesa.jpeg",
+    "imageAlt": "Ilustração de taças de sobremesa",
     "pix": true
   },
   {
