@@ -666,8 +666,8 @@ export const gifts: Gift[] = [
     "category": "experiencias",
     "name": "Dia de Praia",
     "description": "Uma contribuição para momentos especiais a dois.",
-    "priceCents": 16000,
-    "image": "praia.webp",
+    "priceCents": 26000,
+    "image": "praia.png",
     "imageAlt": "Ilustração de dia de praia",
     "pix": true
   },
