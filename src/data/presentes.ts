@@ -700,16 +700,6 @@ export const gifts: Gift[] = [
     "pix": true
   },
   {
-    "id": "spa",
-    "category": "experiencias",
-    "name": "Dia de Spa",
-    "description": "Uma contribuição para momentos especiais a dois.",
-    "priceCents": 35000,
-    "image": "spa.webp",
-    "imageAlt": "Ilustração de dia de spa",
-    "pix": true
-  },
-  {
     "id": "piquenique",
     "category": "experiencias",
     "name": "Piquenique a Dois",
