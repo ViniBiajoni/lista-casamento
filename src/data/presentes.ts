@@ -519,7 +519,7 @@ export const gifts: Gift[] = [
     "name": "Kit de Almofadas",
     "description": "Um detalhe especial para a nossa casa.",
     "priceCents": 12990,
-    "image": "almofadas.webp",
+    "image": "almofadas.jpeg",
     "imageAlt": "Ilustração de kit de almofadas",
     "pix": true,
     // "storeUrl": "https://www.amazon.com.br/s?k=Kit%20de%20Almofadas"
@@ -627,7 +627,7 @@ export const gifts: Gift[] = [
     "name": "Passeio Cultural",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 18000,
-    "image": "passeio-cultural.webp",
+    "image": "passeio-cultural.png",
     "imageAlt": "Ilustração de passeio cultural",
     "pix": true
   },
