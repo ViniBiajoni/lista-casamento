@@ -46,7 +46,7 @@ export const site: SiteConfig = {
   firstName: 'Lis',
   secondName: 'Vinícius',
 
-  date: '12 DE MÊS DE 2027',
+  date: '',
 
   greeting:
     'Estamos montando nossa casa e preparando a lua de mel. Se quiser nos presentear, reunimos aqui algumas ideias para esse começo.',

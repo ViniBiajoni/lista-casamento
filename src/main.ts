@@ -75,7 +75,8 @@ el('hero-title').replaceChildren(
   site.secondName
 );
 
-el('hero-date').textContent = `CASAMENTO / ${site.date}`;
+// el('hero-date').textContent = `CASAMENTO ${site.date}`;
+el('hero-date').textContent = `CASAMENTO`;
 el('hero-message').textContent = site.greeting;
 
 const cover = el<HTMLImageElement>('cover');
@@ -960,8 +961,7 @@ const deliveryInstruction = !deliveryVisible
   : address.mode === 'demo'
     ? 'Os endereços mostrados nesta versão são ilustrativos. Não os utilize para entregas reais.'
     : deliveryAddresses.length === 1
-      ? 'Use o endereço informado na seção de entrega.'
-      : 'Escolha um dos endereços informados na seção de entrega. Não é necessário enviar para ambos.';
+      ? 'Escolha um dos endereços informados na seção de entrega. Não é necessário enviar para ambos.' : "";
 
 el('store-guide').textContent =
   `Caso prefira enviar um presente, confira o preço, o frete e o prazo na loja desejada. ${deliveryInstruction}`;

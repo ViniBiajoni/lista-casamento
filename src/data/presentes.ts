@@ -48,7 +48,7 @@ export const gifts: Gift[] = [
     "name": "Cafeteira Espresso",
     "description": "Para preparar aquele café especial.",
     "priceCents": 60900,
-    "image": "cafeteira_expresso.webp",
+    "image": "cafeteira_expresso.jpeg",
     "imageAlt": "Ilustração de cafeteira espresso",
     "pix": true,
     "featured": true,
@@ -585,7 +585,7 @@ export const gifts: Gift[] = [
     "name": "Diária na Lua de Mel",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 45000,
-    "image": "hospedagem.png",
+    "image": "diaria-hotel.jpeg",
     "imageAlt": "Ilustração de diária na lua de mel",
     "pix": true
   },
@@ -645,7 +645,7 @@ export const gifts: Gift[] = [
     "name": "Brinde na Lua de Mel",
     "description": "Uma contribuição para momentos especiais a dois.",
     "priceCents": 12000,
-    "image": "brinde.png",
+    "image": "brinde.jpeg",
     "imageAlt": "Ilustração de brinde na lua de mel",
     "pix": true
   },
